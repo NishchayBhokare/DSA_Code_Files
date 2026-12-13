@@ -56,6 +56,9 @@ class Solution {
     }
 };
 
+
+
+
 //Approach 1:using DFS traversal..but without using parent data structure..only using parent varaible.
  bool solve(int node, int parent, vector<vector<int>>& adj,
     unordered_map<int,bool>&visited){
